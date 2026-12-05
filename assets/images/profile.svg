@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 320">
+  <defs>
+    <pattern id="scan" width="5" height="5" patternUnits="userSpaceOnUse"><path d="M0 1h5" stroke="#000" stroke-opacity=".16"/></pattern>
+  </defs>
+  <path fill="#4a4b3e" d="M0 0h640v320H0z"/>
+  <circle cx="320" cy="115" r="57" fill="#101210"/><path d="M209 284v-23a111 111 0 0 1 222 0v23z" fill="#101210"/><path d="M251 105h138v32H251z" fill="#9d342c"/>
+  <path fill="url(#scan)" d="M0 0h640v320H0z"/>
+  <path d="M18 50V18h34m536 0h34v32m0 220v32h-34m-536 0H18v-32" fill="none" stroke="#ded7b8" stroke-opacity=".7" stroke-width="2"/>
+</svg>
